@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+<link rel="stylesheet" href="studentregistrationform.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="image">
+<img src="SMMN collage logo.png" alt="Logo">
+</div>
+
+<h4 class="Topname">Ahmednagar Jilha Maratha Vidya Prasarak Samaj's</h4>
+<h1 class="collagename">Shri. Mulikadevi Mahavidyalay Nighoj</h1>
+<h4 class="tal">Tal- Parner, Dist- Ahmednagar</h4>
+    <div class="top-buttons">
+        <button onclick="showSearch()">🔍 Search Student</button>
+        <button onclick="showForm()">➕ Add Student</button>
+       <!-- <button onclick="showDelete()"></button> -->
+        <button onclick="showAll()">📋 All Students</button>
+
+        <div class="informationofcollage">
+            <P>Phone No.: 1234567890   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   Website:shrimulikadevi.com</P>
+            <p><span style="margin-right:10px;">Email:-</span><a href="mailto: ascnighoj@gmail.com">ascnighoj@gmail.com</a></p>
+        </div>
+    </div>
+
+    <input type="text" id="searchBox" class="searchBox" placeholder="Search by name...">
+
+
+    <div id="result"></div>
+
+    <div class="form-box" id="formBox">
+        <div class="form-inner">
+            <form id="form">
+
+                <h2>Student Registration Form</h2>
+
+                <label>Name:</label>
+                <input type="text" id="name" required>
+
+                <div class="row">
+                    <input id="father" placeholder="Father Name" required>
+                    <input id="mother" placeholder="Mother Name" required>
+                </div>
+
+                <label>Mobile:</label>
+                <input type="number" id="mobile" required>
+
+                <label>Email:</label>
+                <input type="email" id="email" required>
+
+                <div class="row">
+                    <input type="date" id="dob" required>
+                    <select id="course" required>
+                        <option value="">Select Course</option>
+                        <option>Engineering</option>
+                        <option>Diploma</option>
+                        <option>Poly Technic</option>
+                    </select>
+                </div>
+
+                <div class="row">
+                    <select id="branch" required>
+                        <option value="">Select Branch</option>
+                        <option>BS Cs/IT</option>
+                        <option>MCA</option>
+                        <option>BBA</option>
+                    </select>
+
+                    <select id="gender" required>
+                        <option value="">Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                </div>
+
+                <label>Address:</label>
+                <textarea id="Address" required></textarea>
+
+                <div class="actions">
+                    <button class="save-btn" type="submit">SAVE</button>
+                    <button class="cancel-btn" type="button" onclick="clearForm()">CANCEL</button>
+                </div>
+
+                <div id="message"></div>
+
+            </form>
+        </div>
+    </div>
+
+</div>
+
+<script src="studentregistrationform.js"></script>
+</body>
+</html>
